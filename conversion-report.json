@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-01T16:20:05.688Z",
+  "sources": {
+    "plugins": "work/plugins.json",
+    "index": "work/index.json"
+  },
+  "inputPlugins": 26047,
+  "considered": 26047,
+  "resolved": 15367,
+  "dropped": 10680,
+  "duplicates": 1102,
+  "outputPlugins": 14265,
+  "bySource": {
+    "index": 4884,
+    "github-git": 5792,
+    "command": 2450,
+    "homepage": 181,
+    "guess": 1948,
+    "github-npm": 94,
+    "readme": 18
+  },
+  "bySourceType": {
+    "npm": 9041,
+    "git": 5224
+  },
+  "byCategory": {
+    "ui": 2879,
+    "other": 1553,
+    "tools": 1537,
+    "session": 1287,
+    "model": 873,
+    "usage": 727,
+    "workflow": 625,
+    "memory": 520,
+    "dev": 434,
+    "theme": 433,
+    "remote": 417,
+    "skill": 391,
+    "security": 371,
+    "notify": 337,
+    "fun": 321,
+    "browser": 294,
+    "docs": 259,
+    "vision": 242,
+    "voice": 232,
+    "identity": 173,
+    "git": 165,
+    "market": 139,
+    "agi": 49,
+    "wsl": 7
+  },
+  "otherCategory": 1553,
+  "npmRequests": 527,
+  "npmFailures": 0,
+  "outputBytes": 11567097,
+  "seconds": 14.193,
+  "droppedReasons": {
+    "npm-package-not-found": 2949,
+    "git-or-tarball-only": 655,
+    "no-install-command": 7076
+  }
+}
